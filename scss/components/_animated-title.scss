@@ -1,0 +1,22 @@
+.animated-title {
+  position: relative;
+  display: inline-block;
+}
+.animated-titlee {
+  text-align: center;
+}
+
+.animated-title::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--accent-color);
+  transition: width 0.5s ease;
+}
+
+.animated-title:hover::after {
+  width: 100%;
+}

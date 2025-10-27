@@ -1,0 +1,23 @@
+.buling-content {
+  max-height: 600px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.buling-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.buling-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.buling-content::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
+
+.buling-content::-webkit-scrollbar-thumb:hover {
+  background: #1d4342;
+}

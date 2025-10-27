@@ -1,0 +1,63 @@
+.page {
+  display: none;
+  padding: 30px;
+  animation: fadeIn 0.5s;
+}
+
+.page.active {
+  display: block;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-header {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  margin-bottom: 25px;
+  border-left: 5px solid var(--primary-color);
+  transition: var(--transition);
+}
+
+.page-header:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.page-header h2 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.page-content {
+  background: var(--light-text);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  min-height: 500px;
+  transition: var(--transition);
+}
+.cardd {
+  overflow-x: auto;
+  width: 300px;
+  height: 600px;
+}
+
+.page-content:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}

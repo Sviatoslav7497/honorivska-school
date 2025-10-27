@@ -1,0 +1,52 @@
+@import "/scss/utils/variables";
+@import "/scss/utils/fonts";
+@import "/scss/base";
+/* Header */
+@import "/scss/components/header";
+
+/* Бокова панель */
+@import "/scss/components/bokovapanel";
+
+/* Основний контент */
+@import "/scss/components/content";
+
+/*-- Головна сторінка --*/
+@import "/scss/components/hero-section";
+
+/* Слайдер на головній сторінці */
+@import "/scss/components/slider-hero";
+
+/* Пагінація для додаткових блоків */
+@import "/scss/components/pagination";
+
+/* Галерея з можливістю перегортання */
+@import "/scss/components/gallery";
+/* Стилі для контенту сторінок */
+@import "/scss/components/card-style";
+
+/*<!-- Сторінка "Вчителі" -->*/
+@import "/scss/components/teacher";
+
+/*table*/
+@import "/scss/components/table";
+
+/* Footer */
+@import "/scss/components/footer";
+
+/* Адаптивність */
+@import "/scss/components/adaptuvnist";
+
+/* Стилі для розділу "Стоп булінг" з прокруткою */
+@import "/scss/components/buling.scss";
+
+/*<!-- картa -->*/
+@import "/scss/components/map";
+
+/* Анімація для заголовків */
+@import "/scss/components/animated-title";
+
+/* Плаваючі елементи */
+@import "/scss/components/floating-element";
+
+/* Пульсуюча анімація */
+@import "/scss/components/pulse-animation";

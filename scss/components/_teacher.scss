@@ -1,0 +1,45 @@
+.teacher-card {
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  transition: var(--transition);
+  background: var(--secondary-color);
+  overflow: hidden; /* Щоб фото не виходило за межі круга */
+}
+
+.teacher-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.teacher-avatar {
+  width: 250px;
+  height: 250px;
+  background: var(--primary-color);
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: var(--secondary-color);
+  transition: var(--transition);
+}
+
+/* Стилі для фото всередині аватара */
+.teacher-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Щоб фото заповнювало круг без спотворень */
+  border-radius: 50%;
+}
+
+.teacher-card:hover .teacher-avatar {
+  transform: scale(1.1);
+  background: var(--accent-color);
+}
+
+.teacher-card:hover .teacher-avatar img {
+  transform: scale(1.05); /* Легкий зум при наведенні */
+}

@@ -1,0 +1,64 @@
+.sidebar {
+  width: 280px;
+  background-color: var(--primary-color);
+  color: var(--light-text);
+  padding: 20px 0;
+  position: fixed;
+  height: calc(100vh - 120px);
+  overflow-y: auto;
+  top: 120px;
+  transition: var(--transition);
+  z-index: 1000;
+}
+
+.school-info {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.school-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.school-info p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.nav-links {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.nav-links li {
+  padding: 0;
+  transition: var(--transition);
+}
+.nav-links li:hover {
+  transform: translateX(5px);
+}
+
+.nav-links a {
+  display: flex;
+  align-items: center;
+  color: var(--light-text);
+  text-decoration: none;
+  padding: 15px 25px;
+  transition: var(--transition);
+  border-left: 4px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: rgba(253, 231, 211, 0.1);
+  border-left: 4px solid var(--secondary-color);
+}
+
+.nav-links i {
+  margin-right: 12px;
+  width: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+}

@@ -1,0 +1,101 @@
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 240px;
+  }
+
+  .main-content {
+    margin-left: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 180px; /* Збільшуємо відступ для мобільних пристроїв */
+  }
+
+  header {
+    height: 180px; /* Збільшуємо висоту header для мобільних пристроїв */
+  }
+  .container {
+    flex-direction: column;
+    padding-top: 100px;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    border-left: none;
+    border-bottom: 4px solid transparent;
+    padding: 12px 15px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    border-left: none;
+    border-bottom: 4px solid var(--secondary-color);
+  }
+
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header-attributes {
+    margin: 15px 0;
+  }
+
+  .header-contact {
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding-top: 200px; /* Ще більший відступ для маленьких екранів */
+  }
+
+  header {
+    height: 200px;
+  }
+
+  .page {
+    padding: 15px;
+  }
+
+  .page-header,
+  .page-content {
+    padding: 20px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .slide-img {
+    height: 250px;
+  }
+
+  .logo-text h1 {
+    font-size: 1.5rem; /* Ще менший розмір для маленьких екранів */
+  }
+}
